@@ -1,0 +1,16 @@
+order_id,date,customer,product,quantity,price
+1001,2025-01-03,Alice,Keyboard,2,45
+1002,2025-01-05,Bob,Mouse,1,20
+1003,2025-01-09,Charlie,Monitor,1,150
+1004,2025-01-11,Alice,Laptop Stand,1,35
+1005,2025-01-12,Diana,Mouse,3,20
+1006,2025-02-02,Eva,Headphones,1,60
+1007,2025-02-04,Frank,Keyboard,1,45
+1008,2025-02-11,Alice,Monitor,2,150
+1009,2025-02-19,Charlie,Mouse,2,20
+1010,2025-03-03,Eva,Laptop Stand,1,35
+1011,2025-03-07,Bob,Headphones,1,60
+1012,2025-03-15,Diana,Monitor,1,150
+1013,2025-03-18,Frank,Mouse,2,20
+1014,2025-03-25,Alice,Keyboard,1,45
+1015,2025-03-27,Charlie,Headphones,1,60
